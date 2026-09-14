@@ -2,7 +2,10 @@
 
 ![](https://api.visitorbadge.io/api/VisitorHit?user=fiorotticaio&countColor=%237B1E7A)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?color=ffffff&size=35&center=true&vCenter=true&width=1000&lines=Hi,+I'm+Caio+Fiorotti!;Welcome+to+my+GitHub!+:%29)](https://git.io/typing-svg)
+<div align="center">
+  <h1>Hi, I'm Caio Fiorotti!</h1>
+  <h3>Welcome to my GitHub! :)</h3>
+</div>
 
 <div align="center">
   <a href="https://www.caiofiorotti.com/"> 
