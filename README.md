@@ -18,7 +18,6 @@ I'm a **Data & AI Engineer** at [Datago](https://datago.com.br/), a Salesforce c
 - 🔬 Applied ML research at the [Robotics and Biomechanics Lab (UFES)](https://labguara.ufes.br/): EMG signal processing and genetic algorithms for robotic prostheses, with **2 IEEE conference papers**
 - 🏅 **Salesforce Certified** MuleSoft Developer I and Tableau Data Analyst
 - 🚀 Builder of **[Caberá](https://chromewebstore.google.com/detail/bflnmoigohaooohkpaeboacemjjaoien)**, a published Chrome extension with its own API, AI 3D-model generation, and WebAR app
-- 🌎 Open to **remote roles** in data engineering, analytics engineering, and ML engineering
 
 ---
 
